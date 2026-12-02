@@ -1,0 +1,21 @@
+{
+  "width": 1280,
+  "height": 720,
+  "fps": 24,
+  "palette": {
+    "ink": "#091521",
+    "ink2": "#0d2533",
+    "cyan": "#68d7dc",
+    "red": "#ea5c56",
+    "amber": "#e9b566",
+    "violet": "#b7a3f7",
+    "paper": "#edf5f2",
+    "muted": "#91a5aa"
+  },
+  "episodes": [
+    {"id":"01-embalaje-campo","short":"EP. 01","title":"EMBALAJE EN CAMPO","accent":"red","duration":30,"steps":[["01 / FIJAR ANTES DE MOVER","Fotografía · hora · batería · estado de pantalla · red visible"],["02 / MANIPULAR SIN EXPLORAR","No abrir apps. No leer chats. No adivinar contraseñas."],["03 / AISLAR · PROTEGER · SELLAR","Bolsa Faraday cuando esté disponible y sea compatible con el procedimiento."],["04 / HACER COINCIDIR LOS REGISTROS","Etiqueta = formulario = empaque"],["ESCENA → BODEGA → LABORATORIO","PRESERVAR LA HISTORIA DEL INDICIO"]]},
+    {"id":"02-bolsa-faraday","short":"EP. 02","title":"BOLSA FARADAY","accent":"cyan","duration":27,"steps":[["01 / REVISAR INTERIOR","Seca · limpia · sin rasgaduras · compatible con el dispositivo"],["02 / INGRESAR SIN ANTENAS EXTERNAS","El cable que sale puede comportarse como antena."],["03 / DOBLAR × 2 · SELLAR","Seguir el cierre del fabricante y usar sello de evidencia."],["04 / VERIFICAR Y DOCUMENTAR","Registrar bolsa, hora, operador y medida aplicada."],["AISLAMIENTO NO ES CUSTODIA","La cadena de custodia continúa."]]},
+    {"id":"03-lluvia-colon","short":"EP. 03","title":"CONTINGENCIA CLIMÁTICA","accent":"amber","duration":27,"steps":[["01 / FIJAR LA CONDICIÓN","Registrar lluvia, humedad, estado visible y momento del hallazgo."],["02 / SECAR EXTERIOR","Paño sin pelusa · sin calor directo · sin encender un equipo apagado."],["03 / PROTEGER SIN ATRAPAR HUMEDAD","Contenedor rígido y seco · desecante cuando corresponda."],["04 / DEJAR CONSTANCIA TÉCNICA","Acta de excepción: qué ocurrió, qué se hizo y por qué."],["COLÓN / LLUVIA NO ES UN PUNTO CIEGO","La contingencia documentada es mejor que la improvisación invisible."]]},
+    {"id":"04-transferencia","short":"EP. 04","title":"TRANSFERENCIA","accent":"violet","duration":28,"steps":[["01 / QUIÉN · CUÁNDO · QUÉ RECIBE","Identificador único · custodio · fecha · hora · condición"],["02 / SELLAR Y COMPARAR","Etiqueta, formulario y empaque deben coincidir."],["03 / REGISTRAR CADA DESTINO","Escena → traslado → bodega → laboratorio"],["04 / PRESERVAR HASTA EL ANÁLISIS","El DEFR conserva. El DES adquiere y analiza en entorno controlado."],["SIN PUNTOS CIEGOS","La trazabilidad también es evidencia."]]}
+  ]
+}

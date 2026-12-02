@@ -1,0 +1,38 @@
+[
+  {
+    "id": "01-embalaje-campo",
+    "path": "/home/ubuntu/evidenciapa/videos/01-embalaje-campo.mp4",
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "duration_seconds": 30,
+    "audio": false
+  },
+  {
+    "id": "02-bolsa-faraday",
+    "path": "/home/ubuntu/evidenciapa/videos/02-bolsa-faraday.mp4",
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "duration_seconds": 27,
+    "audio": false
+  },
+  {
+    "id": "03-lluvia-colon",
+    "path": "/home/ubuntu/evidenciapa/videos/03-lluvia-colon.mp4",
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "duration_seconds": 27,
+    "audio": false
+  },
+  {
+    "id": "04-transferencia",
+    "path": "/home/ubuntu/evidenciapa/videos/04-transferencia.mp4",
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "duration_seconds": 28,
+    "audio": false
+  }
+]
